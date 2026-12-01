@@ -1,0 +1,98 @@
+{
+  "Event": {
+    "uuid": "bc321697-02b3-553c-bd46-35e012cc2962",
+    "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned BCH Addresses (7)",
+    "date": "2026-11-23",
+    "analysis": "2",
+    "threat_level_id": "2",
+    "published": true,
+    "distribution": "3",
+    "timestamp": "1796116004",
+    "Orgc": {
+      "name": "AllSwap Security Labs",
+      "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear",
+        "colour": "#ffffff"
+      },
+      {
+        "name": "osint:source-type=\"official-sanctions-list\"",
+        "colour": "#004c99"
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "7ca19f63-5908-5d2e-8ed8-2381bc293736",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "18M8bJWMzWHDBMxoLqjHHAffdRy4SrzkfB",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - BCH | Entity: Secondeye Solution | SDN Ref: 30518 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "8b46e43d-846c-50ab-aac0-cba20d9ca8b2",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "qpf2cphc5dkuclkqur7lhj2yuqq9pk3hmukle77vhq",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - BCH | Entity: SOUTHFRONT | SDN Ref: 31212 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "2aa99b98-43aa-5e38-a46b-81c79156b244",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "qpusmp64rajses77x95g9ah825mtyyv74smwwkxhx3",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - BCH | Entity: Peijnenburg Alex Adrianus Martinus | SDN Ref: 39585 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "e1a825cc-ef07-5e42-941a-185be57bdd75",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "qq3vlashthktqpeppuv7trmw070e3mydgq63zq348v",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - BCH | Entity: SOUTHFRONT | SDN Ref: 31212 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "1f4f7d09-bb9f-5444-9eb7-9346f6f24f1e",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "qqyuc9s700plhzr6awzru7g5z2d2p906uyrm6ht0r0",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - BCH | Entity: Grimm Matthew Simon | SDN Ref: 39593 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "31729f3b-d9d5-565f-b13d-86b7c129b5ea",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "qz9f2vz3033sg5vc5mf7m7xshmj0jugy4ummf05jk8",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - BCH | Entity: Grimm Matthew Simon | SDN Ref: 39593 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "cbb6bca3-a8e2-5e6a-8207-1470de2d809c",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "qzjv8hrdvz6edu4gkzpnd4w6jc7zf296g5e9kkq4lx",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - BCH | Entity: SOUTHFRONT | SDN Ref: 31212 | Source: U.S. Treasury OFAC"
+      }
+    ]
+  }
+}

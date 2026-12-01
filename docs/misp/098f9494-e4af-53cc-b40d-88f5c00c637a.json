@@ -1,0 +1,38 @@
+{
+  "Event": {
+    "uuid": "098f9494-e4af-53cc-b40d-88f5c00c637a",
+    "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned XVG Addresses (1)",
+    "date": "2026-11-23",
+    "analysis": "2",
+    "threat_level_id": "2",
+    "published": true,
+    "distribution": "3",
+    "timestamp": "1796116004",
+    "Orgc": {
+      "name": "AllSwap Security Labs",
+      "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear",
+        "colour": "#ffffff"
+      },
+      {
+        "name": "osint:source-type=\"official-sanctions-list\"",
+        "colour": "#004c99"
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "e9187d14-7a1f-512e-bafd-211139312f38",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "DFFJhnQNZf8rf67tYnesPu7MuGUpYtzv7Z",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XVG | Entity: RAZA Mujtaba Ali | SDN Ref: 30520 | Source: U.S. Treasury OFAC"
+      }
+    ]
+  }
+}

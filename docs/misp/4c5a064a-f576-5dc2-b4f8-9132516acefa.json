@@ -1,0 +1,968 @@
+{
+  "Event": {
+    "uuid": "4c5a064a-f576-5dc2-b4f8-9132516acefa",
+    "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned USDT Addresses (94)",
+    "date": "2026-11-23",
+    "analysis": "2",
+    "threat_level_id": "2",
+    "published": true,
+    "distribution": "3",
+    "timestamp": "1796116004",
+    "Orgc": {
+      "name": "AllSwap Security Labs",
+      "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear",
+        "colour": "#ffffff"
+      },
+      {
+        "name": "osint:source-type=\"official-sanctions-list\"",
+        "colour": "#004c99"
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "bdec1dcf-1e99-503d-938b-49b623f7b8e5",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0x175d44451403Edf28469dF03A9280c1197ADb92c",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Gaza Now | SDN Ref: 47635 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "083b99e5-e96a-5ab7-a4fe-4185f98e45e7",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0x19aa5fe80d33a56d56c78e82ea5e50e5d80b4dff",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: SUEX OTC, S.R.O. | SDN Ref: 33151 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "09a8e295-ffbd-5b21-9e0b-284a020a178f",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0x2f389ce8bd8ff92de3402ffce4691d17fc4f6535",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: SUEX OTC, S.R.O. | SDN Ref: 33151 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "4c550a18-6366-5d27-ae71-127fd5c6631c",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0x38735f03b30FbC022DdD06ABED01F0Ca823C6a94",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Hanafin John Desmond | SDN Ref: 43085 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "f95a784d-3280-50b2-90c3-d0be95f17fec",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0x983a81ca6FB1e441266D2FbcB7D8E530AC2E05A2",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Valerian Labs, Inc. | SDN Ref: 45314 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "3420b7b3-c025-5323-b8bd-375e32f73e02",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0xb6f5ec1a0a9cd1526536d3f0426c429529471f40",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Kim Sang Man | SDN Ref: 43377 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "ae0cc42b-dce9-542a-8b69-63b023f06124",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0xfac583c0cf07ea434052c49115a4682172ab6b4f",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Wang Mingming | SDN Ref: 45404 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "eeff5449-5709-5911-ab49-26e7725e9d80",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0xfec8a60023265364d066a1212fde3930f6ae8da7",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Polyanin Yevgeniy Igorevich | SDN Ref: 33858 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "8e7db2dc-d5e3-5d45-b34e-4daf133b8b57",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "16iWn2J1McqjToYLHSsAyS6En3QA8YQ91H",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: SUEX OTC, S.R.O. | SDN Ref: 33151 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "f81b0585-c2b9-5f1c-8c21-8f98d4ef7418",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "1CF46Rfbp97absrs7zb7dFfZS6qBXUm9EP",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: SUEX OTC, S.R.O. | SDN Ref: 33151 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "e7301655-1eaa-5da2-954e-11a67c0e7a24",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "1Df883c96LVauVsx9FEgnsourD8DELwCUQ",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: SUEX OTC, S.R.O. | SDN Ref: 33151 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "9305ff23-2940-5c53-bcb2-878a24020256",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "1KUUJPkyDhamZXgpsyXqNGc3x1QPXtdhgz",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: SUEX OTC, S.R.O. | SDN Ref: 33151 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "446d4f41-eea1-502c-b0c6-842158a457fb",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "1LrxsRd7zNuxPJcL5rttnoeJFy1y4AffYY",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: SUEX OTC, S.R.O. | SDN Ref: 33151 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "355e2d3d-10c1-5928-b7bd-8fad6e86a1c0",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "3E6ZCKRrsdPc35chA9Eftp1h3DLW18NFNV",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: GARANTEX EUROPE OU | SDN Ref: 36025 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "dc273fb7-8c76-546a-a061-5c2df07c9755",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "3LtcaPbCj87CwJHnRX3vh7c2y9RZQqeSy8",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHATEX | SDN Ref: 33854 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "a0df84f9-de6c-59b9-983b-c09731a67687",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "7545aebe-3266-55fe-8c6b-256daaaa077c",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TA39q3p75XRSWYAEaSF7dANtyksoa3sLge",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "dd4374d4-07ff-5c89-9806-1d7fd83d7bd9",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TBATDh41qMQ1yeVYecneEvhpfayYmkAQWS",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "df64bd91-50d5-51cd-9536-b50025a8b227",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TBWRDpQsW1ZVPGGaBAwVLNb7iqmVBuM1nj",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "b70fd520-1e2f-5926-9ff1-8dcc0cfd165e",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TBYRhsZR7Mdn9ezpGVLwZiNVnGm8wZGLAD",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "35913463-0b51-5075-883b-728d2b17bbc5",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TBZefVsyQpzzxc2WSCLbZBECvxVdzGqdtC",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "3c8956b8-e394-575e-8325-4941261a775f",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TBwghbQMsBC5xcUxE7ZpYXhfDMXZAfiFv6",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "e9f68ace-a43c-5402-ba3a-9501ad6effc2",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TC4VsFHJdZ66BdwobZxkudVZBVmQZgCP65",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Ansarallah | SDN Ref: 47664 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "0ce055ce-56ae-5420-95d4-9db7855d407c",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TC5UNu3LGrjjVCuLNDdVgjm4oL5cQAyFRZ",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "ffbaa231-2974-5351-8528-7d5d877aecd2",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TCA7AfTSuDmgYk2VaezfPuZF4Z4X8wxwcQ",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "64e79e03-d9a6-552f-8d3e-f695740515e8",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TDNKsLvsY2iSznyghddXz7ZDRc4X3191Z8",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "921d5c68-e3c4-5550-8eb6-5c5c37483d2d",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TDdbRFoBTEmE3qiR69Y6rKRSG1hoF65QaE",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Chirkinyan Elena | SDN Ref: 52074 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "9dc77ad0-d591-5309-9ac9-43de86875085",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TDprk9jeYPVm6khkBp1u7fwuyJcEJFrPWD",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Ansarallah | SDN Ref: 47664 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "e9161266-381e-56b5-8cb5-939c964d06fd",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TDwN1Eq62bqvVhfGAjdRRJjE46jsi5KNMV",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Ansarallah | SDN Ref: 47664 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "4837c7ef-bcd4-5fe0-ad83-38307c301918",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TE3mCcPULjPUE7ykX7RArDPAhyahoy3d2j",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "b3b5998b-7fc4-5f22-8a1f-7c9dea3b2cb6",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TEAqwfMhXLaomXhZ8KeMhx3njGmQEDnsUR",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Shen Xingbiao | SDN Ref: 45312 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "5b7efb00-c357-5cfe-a51d-7cc99e98a0bf",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TEFph7dZoUN5233cGEzF6XFwRpjPF8fQDS",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Gambashidze Ilya Andreevich | SDN Ref: 45213 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "56bc53dc-63eb-5710-82f3-89ac433a581e",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TF4J8Gp7zbS8NA3HLuxsLdx7Ebzr6weCGn",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "022632ad-80f8-5586-bf8d-1842e15207b2",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TFFvv7NAWmbcVfA7QN81mMvUC25TWj1WJx",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Al-Jamal Sa'id Ahmad Muhammad | SDN Ref: 32171 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "7b4cf005-44af-5e87-a0d5-0dd4219c6ff0",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TFdHux43bs21qRsygv5WQWfgtbQeT6nXey",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "c001c782-b74f-5549-860c-70fbbea3b871",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TFrH3dcpnR3tADrAcfyJwiK4brsgf3B7PG",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "702e853c-0b64-5b1c-ae8e-855a38065dd6",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TFurWgnyNMq9bhLrLoT9FGnrLfAL2BtR5R",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "fc874cd4-be27-5759-99bc-91c88941da78",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TGDaYNWFXi9HJ7NacfETF15vhUH7eRhKzt",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "48029b69-0b41-5d9c-852f-ff616a1e831d",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TGJVc32ig2u8tQsYMLE7KXHT5NDQroaVNU",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Gaza Now | SDN Ref: 47635 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "b9ffc054-78e5-5639-ba3c-8b0c417be97a",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TGKgLatirRpTugS6wgCUKerjLbzWKXAVqx",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "09d5548b-451b-555a-92c0-0553b3e5b6f8",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TGMFaAXH15oaW8MpcNHLid6NbMKWaaNPdC",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "5046a170-4b81-55a1-a261-f486a7e26372",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TGRZZsD8gxahF5oE6C7K8LLRHqQzoPa5bX",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "dc544cc6-1685-571c-b288-42a478409497",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TGUPpmW2bAnMCLe5ih2CFisfCHk4gTFDsx",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Ansarallah | SDN Ref: 47664 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "7253e6e0-de75-5273-bafe-f580fe68d7ec",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TGdpkwNVFjw2DnbHBCFKLvCygPVPz9w4iM",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "329c0fa4-53e2-5085-9718-95223b7d1406",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TGpNzk9noyvCCdnFPuSg5cqptPs16LjXZq",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "5d717a1b-c334-522b-b450-1796df73099e",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TH96tFMn8KGiYSLiwcV3E2UiaJc8jmcbz3",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Gaza Now | SDN Ref: 47635 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "4e3e8fbe-81f8-58f1-89c5-5731c0aafdc7",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "THEQTsqPhRDDfgcfBW5npH5Lr9PZhpthrf",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "812ee8b6-0b68-5782-9d91-2283c2f95bbb",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "THHb5iMAbZgQYY19h6uY66y5xt6e11gcZC",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "2b9718ff-1e34-5d7d-b9ab-b276694b144c",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "THUqqeevBQS3EYordDJKwp8DLFknesnfCD",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "2d3c33e9-c142-5fa5-a96f-b4ef2fd554ce",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "THh5woR8qfmDsNknQ3agPYzQSiRtMnKsTh",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Al-Jamal Sa'id Ahmad Muhammad | SDN Ref: 32171 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "c9228c14-0bd8-51fe-9215-28685730e664",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "THob8vRrpDybXeqZDj8ukQhMjJVJ5nCbTW",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "fb782fd0-deaf-5f6a-9a2a-04fe87cd5903",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TJ812KESWjzJZGEWBPFCu74Js5zQS7jN5A",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "b854a15e-554a-5b39-bd38-ecc6d6d696f2",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TJBg9SxwiUUoqJGk18vK9avxkuV8GrKMK7",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "5ebc771b-7d58-50d7-b178-ade8950f6251",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TJCBpxZ3yC7C7oegSRZMFxBcscmUVeSA36",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Tsoris Almpertos | SDN Ref: 58409 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "8e7d5d8a-d85a-5344-8af9-55acb80b0f83",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TLM3zA3EWycoDX4ZX4gKze7sgfbdkntTum",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU KONSTRUKTORSKOE BYURO VOSTOK | SDN Ref: 50110 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "e505fcce-f24b-5b21-b8b3-856a20b742a0",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TLNRT524dzL5FF1nJHDhYEMFpeWjLjRbz1",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Al-Jamal Sa'id Ahmad Muhammad | SDN Ref: 32171 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "f3ea5ade-d122-580b-abca-88e46aebc0d7",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TLRMHPjLGXsVpD9RVzSfat6zDiVDrd4b4w",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "ae20f53c-e91a-5b4d-9b73-dfffe615c9fb",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TM6Kix9wH8cYQ4rLpFifsQ4ddH3rPX3f8p",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Ansarallah | SDN Ref: 47664 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "1d1ae372-bdd4-5b50-accb-5e21f4cd0c4e",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TMECKT19hfumcK3KqQKbhxkn1ohyeR58xu",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "f92191dd-d595-521d-b85b-eb5eaf485497",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TMGLqRQ4twjW8wJhVH1mQR7nUThpGHUsN3",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Gambashidze Ilya Andreevich | SDN Ref: 45213 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "18ca4f1e-3643-55ed-a04a-f37192d9245a",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TMgnRWb9xFMtktny9Lzty21QYLLQD93ft6",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "d5d46869-03aa-5830-86ed-4c13902a16f8",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TMiSGhXXVsvJzqwGbwAsGiFxWg2eALZoM5",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "316df9af-454a-51c7-9b1c-c32c7cb7a6e7",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TPF9UQhqpV18BPWg5xo6MeB3h8t4iEg9gP",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "32c0a70b-d365-5f5b-a219-443e172cf23b",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TPPR7e8hGC57dexrE2jy1f94wtuGyVP6Dp",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "2096f299-bb39-5cdd-8161-777fe46a772d",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TPcUZYthDfxNsHQnZZGBM1BDNBeNSjfPZE",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "2db5b49a-7079-518b-a5a0-ad3435e30606",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TPo3JyryRcQ3uhBWexeYhtkpMitsUwY4uB",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "2cedd44e-845f-588b-8226-1bbc400cacf6",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TQ5mpZPbQMSq2s1vSM3RJgiB1AsTsiTpFZ",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Ansarallah | SDN Ref: 47664 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "a09639b9-a5b9-5113-902f-3d2ff9fbd4a5",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TQKQ4ntejdYYJpuYkFz8oCSDoXW6RKRDdY",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "5cfca502-fae2-50b6-a683-61b72e14c5bd",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TQthYM5nLqwAEr6DScC8tRtw29ncEB53mK",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "5190856f-f31e-5669-a81b-b7840e3ad31f",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TR18rEj7gWjKBJLYrowyfnvjWLTTsXGngK",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "4bc4b297-e4a5-5cbd-9c11-8131b6cdeb6c",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TRkGqvaobVp4XDNmSceRo5hDcJYDTFmYjd",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "019ca734-0fe7-5f31-88cf-807f0bd37226",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TTAHMdqoom4f2VTWniroPWQHcTRZ4caoH4",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Al-Jamal Sa'id Ahmad Muhammad | SDN Ref: 32171 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "f5ea7831-d0b9-578a-84fb-00262a898f94",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TTUqoT6EAmiM1xLvwVwxhjvjaoEUGtKDdZ",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "b1d37809-3fe5-5a01-a9ea-50721a35ecf9",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TTct1DezYvriNWU7Wi3mygLoskkaw61mra",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "8c9467c1-9c49-5e51-b287-816a64f0e9d5",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TTgcTTNbNuFdbrhvbjMZVrdU5KALyzDaPw",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Gaza Now | SDN Ref: 47635 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "4f8be6c6-06f2-53fd-9024-19e6af6af25c",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TTzMs5AR66jr9mQMkWfCHVwd3AiLLYPepQ",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "b7b981bf-14a7-552e-9ba9-9a29c76c9485",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TUKsuPVb8kgJVFp5x528KC5HisUVdzxami",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "87fbf888-0561-59e8-a78a-eb9d6a3f6474",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TV5ZTpKDszLTF6XcMnPongS33pwBgF91by",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Al-Jamal Sa'id Ahmad Muhammad | SDN Ref: 32171 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "8b35d951-18ab-54d3-81c4-6f592737cf7a",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TVDsEFm19zLV8HeXdt6G75rLroxnp6uqpV",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "9fa0733f-bd2f-570f-b5b3-1d02b5122012",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TVacWx7F5wgMgn49L5frDf9KLgdYy8nPHL",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Shafiu Ali | SDN Ref: 44445 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "b75fc797-eb32-55bb-bb3f-190560dcd52e",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TVn4q7L4fKEPbygi7UHq1CKfZxtbeuMV5q",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Ansarallah | SDN Ref: 47664 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "665dfc64-47eb-5454-b982-56104e6e18a3",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TVu2SiQrWSnfwk8quAeDxfiaLy6FHzYkMA",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "2da1eb54-245b-582d-953e-4d414b050968",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TVyiDQ25H6Rx6PcNV1WyjGasGSa8ehj1Uv",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "a8380332-01fe-5dea-89d3-2184c3d4c651",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TW3RgbhYkFEFnmRJ9mE9b83T9XYSMkjwuD",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "b09e34df-7a8a-5237-a2e7-655e3af5465f",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TWBAPzpPiZarfVsY2BLXeaLhNHurn4wkWG",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: AL-LAW Tawfiq Muhammad Sa'id | SDN Ref: 48302 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "08e63f27-4d4d-59ce-8dba-548edd81da31",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TWwv8FQiES3yHGig7y3zJWYuPaZfSV3vmY",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "bba7a4af-b49f-5499-a49a-f78dba56f9bb",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TX5GV4DyfxNB3rPkzZJhmqZ1efVmL4rEqG",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Task Force Rusich | SDN Ref: 38665 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "6c456c59-c191-5de6-acd3-752e6194cf38",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TXEaKf4rT3rMoD3Vuqnuhwr6vLq6BL5t33",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Ansarallah | SDN Ref: 47664 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "3f010d85-6c8e-585d-a350-882b762ad24a",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TXEsK1sEsKjZ1xtHitnyAAoqw3WLdYdRNW",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: Gaza Now | SDN Ref: 47635 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "8c083ea1-8fa2-545c-8053-51ecb83f99ab",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TXFUYHVJMDyKikutvCG6qNgTUS5pxtZhHs",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "3e3120e3-e5b1-5491-b5ff-c8666e3e62ed",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TXc4kRiMEcdXRxWpSKkD5qKaARExN4uxPq",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "6d8c03f7-25e8-5989-b195-139db272c489",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TYD6a4PAAfAgegEdDf9oZUnW4DFmS8jeFT",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "4dedaa23-0bdd-578a-8cfc-12ee036f6bf8",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TYK29mbyvVxLaLUKdFSTRADMwoxaVbVZQg",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "4b713fa6-4fa0-5956-a499-08abbcb01b8e",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "TYxwUhoLPF7AgfG9GaXFEp8CQi8K8KG1m3",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDT | Entity: CHEIL CREDIT BANK | SDN Ref: 22985 | Source: U.S. Treasury OFAC"
+      }
+    ]
+  }
+}

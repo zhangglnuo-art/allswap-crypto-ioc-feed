@@ -1,0 +1,158 @@
+{
+  "Event": {
+    "uuid": "07f69b7a-eb18-5335-af37-62d5d1266236",
+    "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned LTC Addresses (13)",
+    "date": "2026-11-23",
+    "analysis": "2",
+    "threat_level_id": "2",
+    "published": true,
+    "distribution": "3",
+    "timestamp": "1796116004",
+    "Orgc": {
+      "name": "AllSwap Security Labs",
+      "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear",
+        "colour": "#ffffff"
+      },
+      {
+        "name": "osint:source-type=\"official-sanctions-list\"",
+        "colour": "#004c99"
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "180e0ea6-6334-54a2-864f-f105a342e280",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "LNf2JDiuunBz7GMDKFYHN4rq5meXWxiwfb",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Wang Yunhe | SDN Ref: 43421 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "37a5c805-c32f-5d4d-adcb-eaabb42bf239",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "LNwgtMxcKUQ51dw7bQL1yPQjBVZh6QEqsd",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: KARASAVIDI Dmitrii | SDN Ref: 29585 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "31c5104e-638b-58dc-9e6f-d50f127f83df",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "LQAhYwwK5AR1JQiQPr7vu8Pu4b6qcxxvNB",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Secondeye Solution | SDN Ref: 30518 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "e05e43cf-c95f-5279-b754-aa0ffc954f0b",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "LWnbjLYUfqeokfbWM4FcU7uk2FP2DSxuWS",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Andreyev Anton Nikolaeyvich | SDN Ref: 29703 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "d2d45b95-7b39-5626-8c42-f6ad7035d5c8",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "LaYUy1DGfVSuSF5KbPhbLrm8kRotqiwUJn",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Andreyev Anton Nikolaeyvich | SDN Ref: 29703 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "e05fb4ba-289f-567b-9c27-8f801fe00c11",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Zheng Guanghua | SDN Ref: 26323 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "fcb8689c-207d-5a00-b015-7fd1099575d7",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "LbPAqHvemZBv3pvAqiAtDnZ3U1t6EziaL1",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Rashevskyi Dmytro | SDN Ref: 57978 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "95ccac4a-be23-538d-8885-7da36f561212",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "LcP1DumXkNJbBtSYD3XxAfsJ2nZR5hLdpM",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Rashevskyi Dmytro | SDN Ref: 57978 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "db2cb5a8-8e64-502c-ab1a-a2af3da30cd9",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "LeKvNdNEzgQkzVVnRdV3fAu2DSF1nLsNw6",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Secondeye Solution | SDN Ref: 30518 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "c4f87f9c-fdf3-5ed3-9f0f-350118bdec02",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "Leo3j36nn1JcsUQruytQhFUdCdCH5YHMR3",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Lifshits Artem Mikhaylovich | SDN Ref: 29702 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "5f4f6bfe-a80c-5855-a3e5-f889e61a323c",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "LgwmgYnraU2uBWHVFUDgAmFCPYj5Yw8C9L",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Secondeye Solution | SDN Ref: 30518 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "4a3a4cbd-c76e-5989-9280-979530b399bb",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "M8yFL6SFC6TreATegTyuSYkDfDRbisdpT3",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Cryptex | SDN Ref: 50641 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "2ba163b1-c2ff-5dd4-b6e9-ba3614bea494",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "ltc1qr8ntsedq8tv0svmxqhzvdcdl5k7kntdmnhwep7",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - LTC | Entity: First VPN Service | SDN Ref: 57975 | Source: U.S. Treasury OFAC"
+      }
+    ]
+  }
+}

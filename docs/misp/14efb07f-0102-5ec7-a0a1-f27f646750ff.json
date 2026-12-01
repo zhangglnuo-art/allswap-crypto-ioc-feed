@@ -1,0 +1,138 @@
+{
+  "Event": {
+    "uuid": "14efb07f-0102-5ec7-a0a1-f27f646750ff",
+    "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned XMR Addresses (11)",
+    "date": "2026-11-23",
+    "analysis": "2",
+    "threat_level_id": "2",
+    "published": true,
+    "distribution": "3",
+    "timestamp": "1796116004",
+    "Orgc": {
+      "name": "AllSwap Security Labs",
+      "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear",
+        "colour": "#ffffff"
+      },
+      {
+        "name": "osint:source-type=\"official-sanctions-list\"",
+        "colour": "#004c99"
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "1dded952-a56a-5ebf-9eaa-79eb871d6560",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: ISIL Khorasan | SDN Ref: 18647 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "b91b9773-00d3-5b0f-bcb2-4d228921919a",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "45ezvPejNsKYntjhyyeb7fbfzi1sxYQozc5Ffseh8jPGW4JZQQVXykNTfK5uGFiij7Hp3qPv3T5HCR7F3Fnmz2mzE1aKQwo",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: ISIL Khorasan | SDN Ref: 18647 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "1e8b234a-de12-5f1c-a92f-5c15458be793",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "47FVhkRkWgnLs81UBqgY8ui6axAB1627HJjkY2qPnWxMbGfx7387kcY6RzScHgGMQAaH6CBxKXAS4862tS2fhs9BRdmuyav",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: ISIL Khorasan | SDN Ref: 18647 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "c1f40bfe-7219-5dbc-894a-02438314e6b0",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "49HqitRzdnhYjgTEAhgGpCfsjdTeMbUTU6cyR4JV1R7k2Eej9rGT8JpFiYDa4tZM6RZiFrHmMzgSrhHEqpDYKBe5B2ufNsL",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: SOUTHFRONT | SDN Ref: 31212 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "d59f0d17-655b-5ac3-a358-84292eba56bc",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "5be5543ff73456ab9f2d207887e2af87322c651ea1a873c5b25b7ffae456c320",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: KARASAVIDI Dmitrii | SDN Ref: 29585 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "7457a399-afb8-55f3-8465-5948f9127279",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "84AwzjeFWXNEuhj8LWinXo93AqYr6wS8ZcnaBCoGhrL7EtvBMBovdhiUSV9xLhjrPA8t64hYSaMc8bHtWXoV9129EHUjU62",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: Parsarad Behrouz | SDN Ref: 53033 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "9e8b0285-7718-5c29-b5e4-4650e8624aa8",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "86ze8c9oUftDSTxzFBhfSJYpjvw6GYkqjeEaggy3hBVL1ou2tk79DfSj5YiZ3wjDHp541tizcQ8bVCxCtVHQncuc3asa8wz",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: Parsarad Behrouz | SDN Ref: 53033 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "479d219e-f427-5b23-a016-8946862c98c9",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "87XWTP9tBECHXCwbyMK1KENoy4GeXkRviNzmhNc5Pvo5ExZ1QXjtRRyFeXPuHf7fNiS7KzBZNJeGweJhMbFB647171y66id",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: Parsarad Behrouz | SDN Ref: 53033 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "af985ad1-4a36-502a-9fe1-4825ebf4f556",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "884Bz8UH63aYsjVdkfWfScRYWZGGNbjFL7pztqvWNSrtYT4reFSwyvkCj9KEGUtheHhhMUj87ciTBFyzoesrMJ4L1FvSoxL",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: SOUTHFRONT | SDN Ref: 31212 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "8ae8fbf8-5e58-57d7-8e2d-1a45bcd95992",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "88wRZuGMuC5YQvXpKpeLFHQeZWW28XtGyZCizkqeypTaRcjzNNKVrCg7PpoEeWaj5A7wwbh5M2X9ycXrfUkbeptACsG4bVn",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: Parsarad Behrouz | SDN Ref: 53033 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "ac604d44-6fa0-5b87-9983-62079d464a37",
+        "category": "Financial fraud",
+        "type": "xmr",
+        "value": "8ANG5NBnApL94YAKRfCSaS7g2fjEi1DWVcFNTn3wQ5HpfsgtnusgxaXE24bbhXukTgF8esRnMsWaReRiqNbSBSbmRE5Nm5M",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - XMR | Entity: Parsarad Behrouz | SDN Ref: 53033 | Source: U.S. Treasury OFAC"
+      }
+    ]
+  }
+}

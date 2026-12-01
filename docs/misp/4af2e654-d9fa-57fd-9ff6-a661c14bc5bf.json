@@ -1,0 +1,48 @@
+{
+  "Event": {
+    "uuid": "4af2e654-d9fa-57fd-9ff6-a661c14bc5bf",
+    "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned USDC Addresses (2)",
+    "date": "2026-11-23",
+    "analysis": "2",
+    "threat_level_id": "2",
+    "published": true,
+    "distribution": "3",
+    "timestamp": "1796116004",
+    "Orgc": {
+      "name": "AllSwap Security Labs",
+      "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear",
+        "colour": "#ffffff"
+      },
+      {
+        "name": "osint:source-type=\"official-sanctions-list\"",
+        "colour": "#004c99"
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "abc19d03-b672-5ae9-ac04-7ec9f3f6b801",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0x983a81ca6FB1e441266D2FbcB7D8E530AC2E05A2",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDC | Entity: Valerian Labs, Inc. | SDN Ref: 45314 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "731f5e48-09e6-5da4-b37c-5836760748ed",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0xb6f5ec1a0a9cd1526536d3f0426c429529471f40",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - USDC | Entity: Kim Sang Man | SDN Ref: 43377 | Source: U.S. Treasury OFAC"
+      }
+    ]
+  }
+}

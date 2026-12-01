@@ -1,0 +1,38 @@
+{
+  "Event": {
+    "uuid": "c5f6026a-7e21-5c72-b30d-97d6f5e425d4",
+    "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned ETC Addresses (1)",
+    "date": "2026-11-23",
+    "analysis": "2",
+    "threat_level_id": "2",
+    "published": true,
+    "distribution": "3",
+    "timestamp": "1796116004",
+    "Orgc": {
+      "name": "AllSwap Security Labs",
+      "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear",
+        "colour": "#ffffff"
+      },
+      {
+        "name": "osint:source-type=\"official-sanctions-list\"",
+        "colour": "#004c99"
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "25b6bc45-b535-59bb-b0c1-8b6f8182aa5d",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - ETC | Entity: KARASAVIDI Dmitrii | SDN Ref: 29585 | Source: U.S. Treasury OFAC"
+      }
+    ]
+  }
+}

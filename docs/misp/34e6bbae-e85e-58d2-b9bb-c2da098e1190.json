@@ -1,0 +1,48 @@
+{
+  "Event": {
+    "uuid": "34e6bbae-e85e-58d2-b9bb-c2da098e1190",
+    "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned DOGE Addresses (2)",
+    "date": "2026-11-23",
+    "analysis": "2",
+    "threat_level_id": "2",
+    "published": true,
+    "distribution": "3",
+    "timestamp": "1796116004",
+    "Orgc": {
+      "name": "AllSwap Security Labs",
+      "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear",
+        "colour": "#ffffff"
+      },
+      {
+        "name": "osint:source-type=\"official-sanctions-list\"",
+        "colour": "#004c99"
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "600f0cae-54a8-58c4-9c3d-98c9675c93df",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "DHzAVdEoL3PjGeLWNdEJwwMA1CeQ9J9Cpo",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - DOGE | Entity: Rashevskyi Dmytro | SDN Ref: 57978 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "7d3bd9a6-175a-5fb4-9c61-9a5edca59f86",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "DTqpKQ96rqkTvHcohQQd9BksmgRjasHgGo",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - DOGE | Entity: Rashevskyi Dmytro | SDN Ref: 57978 | Source: U.S. Treasury OFAC"
+      }
+    ]
+  }
+}

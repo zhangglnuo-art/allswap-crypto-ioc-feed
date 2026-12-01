@@ -1,0 +1,68 @@
+{
+  "Event": {
+    "uuid": "065e639c-3930-5dac-a710-e4153152a849",
+    "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned SOL Addresses (4)",
+    "date": "2026-11-23",
+    "analysis": "2",
+    "threat_level_id": "2",
+    "published": true,
+    "distribution": "3",
+    "timestamp": "1796116004",
+    "Orgc": {
+      "name": "AllSwap Security Labs",
+      "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear",
+        "colour": "#ffffff"
+      },
+      {
+        "name": "osint:source-type=\"official-sanctions-list\"",
+        "colour": "#004c99"
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "57d11174-52d6-5981-a532-efdd8eec5e74",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - SOL | Entity: Sokolovski Rolan | SDN Ref: 56360 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "dbdddd84-af0b-563b-b090-bef4284bacc6",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "6wjqWWra8ombzaw6VHrG5xpQ972jCYF6bbHiFCbWmr4U",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - SOL | Entity: SHPS Shelbit | SDN Ref: 58287 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "338420dc-c0d0-568e-b7d8-e80799f70a11",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "Fc1EwQUZyTEagaDvA1utHXCcZNyG1x2PLt2DfNu1cJdH",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - SOL | Entity: Rashevskyi Dmytro | SDN Ref: 57978 | Source: U.S. Treasury OFAC"
+      },
+      {
+        "uuid": "56593735-9e3d-5c1c-80c2-94ca0a067288",
+        "category": "Financial fraud",
+        "type": "other",
+        "value": "FuCC7GoYwt5TsNTjWL23Xx9UKCvC18chjMEFPL3vJDCC",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1796116004",
+        "comment": "OFAC SDN Digital Currency Address - SOL | Entity: Rashevskyi Dmytro | SDN Ref: 57978 | Source: U.S. Treasury OFAC"
+      }
+    ]
+  }
+}
