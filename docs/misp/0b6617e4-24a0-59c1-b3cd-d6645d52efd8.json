@@ -2,12 +2,12 @@
   "Event": {
     "uuid": "0b6617e4-24a0-59c1-b3cd-d6645d52efd8",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned XRP Addresses (1)",
-    "date": "2026-11-23",
+    "date": "2026-12-02",
     "analysis": "2",
     "threat_level_id": "2",
     "published": true,
     "distribution": "3",
-    "timestamp": "1796116004",
+    "timestamp": "1796269536",
     "Orgc": {
       "name": "AllSwap Security Labs",
       "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
@@ -30,7 +30,7 @@
         "value": "rnXyVQzgxZe7TR1EPzTkGj2jxH4LMJYh66",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796116004",
+        "timestamp": "1796269536",
         "comment": "OFAC SDN Digital Currency Address - XRP | Entity: CHATEX | SDN Ref: 33854 | Source: U.S. Treasury OFAC"
       }
     ]
