@@ -7,7 +7,7 @@
     "threat_level_id": "2",
     "published": true,
     "distribution": "3",
-    "timestamp": "1796269536",
+    "timestamp": "1796361017",
     "Orgc": {
       "name": "AllSwap Security Labs",
       "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
@@ -30,7 +30,7 @@
         "value": "0x983a81ca6FB1e441266D2FbcB7D8E530AC2E05A2",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796269536",
+        "timestamp": "1796361017",
         "comment": "OFAC SDN Digital Currency Address - USDC | Entity: Valerian Labs, Inc. | SDN Ref: 45314 | Source: U.S. Treasury OFAC"
       },
       {
@@ -40,7 +40,7 @@
         "value": "0xb6f5ec1a0a9cd1526536d3f0426c429529471f40",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796269536",
+        "timestamp": "1796361017",
         "comment": "OFAC SDN Digital Currency Address - USDC | Entity: Kim Sang Man | SDN Ref: 43377 | Source: U.S. Treasury OFAC"
       }
     ]
