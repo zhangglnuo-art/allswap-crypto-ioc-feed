@@ -7,7 +7,7 @@
     "threat_level_id": "2",
     "published": true,
     "distribution": "3",
-    "timestamp": "1796361017",
+    "timestamp": "1796476570",
     "Orgc": {
       "name": "AllSwap Security Labs",
       "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
@@ -30,7 +30,7 @@
         "value": "rnXyVQzgxZe7TR1EPzTkGj2jxH4LMJYh66",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796361017",
+        "timestamp": "1796476570",
         "comment": "OFAC SDN Digital Currency Address - XRP | Entity: CHATEX | SDN Ref: 33854 | Source: U.S. Treasury OFAC"
       }
     ]
