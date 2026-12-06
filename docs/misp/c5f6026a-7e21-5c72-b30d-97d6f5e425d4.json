@@ -7,7 +7,7 @@
     "threat_level_id": "2",
     "published": true,
     "distribution": "3",
-    "timestamp": "1796476570",
+    "timestamp": "1796563435",
     "Orgc": {
       "name": "AllSwap Security Labs",
       "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
@@ -30,7 +30,7 @@
         "value": "0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796476570",
+        "timestamp": "1796563435",
         "comment": "OFAC SDN Digital Currency Address - ETC | Entity: KARASAVIDI Dmitrii | SDN Ref: 29585 | Source: U.S. Treasury OFAC"
       }
     ]

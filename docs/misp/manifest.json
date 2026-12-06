@@ -18,7 +18,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned ARB Addresses (1)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "bc321697-02b3-553c-bd46-35e012cc2962": {
     "Orgc": {
@@ -39,7 +39,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned BCH Addresses (7)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "36e69e23-6294-5a1f-8a16-01f488032ce3": {
     "Orgc": {
@@ -60,7 +60,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned BNB Addresses (1)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "9590c82e-6064-5197-a8d9-d0de2565b13d": {
     "Orgc": {
@@ -81,7 +81,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned BSC Addresses (1)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "21b5cfa7-b6ca-5aaf-b849-4a0869fde0fa": {
     "Orgc": {
@@ -102,7 +102,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned BSV Addresses (1)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "f64837f8-887a-528b-b4ab-c892b8817e6c": {
     "Orgc": {
@@ -123,7 +123,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned BTG Addresses (1)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "2dc1995a-c66c-5b29-bfa3-995bacfe47d6": {
     "Orgc": {
@@ -144,7 +144,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned DASH Addresses (5)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "34e6bbae-e85e-58d2-b9bb-c2da098e1190": {
     "Orgc": {
@@ -165,7 +165,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned DOGE Addresses (2)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "c5f6026a-7e21-5c72-b30d-97d6f5e425d4": {
     "Orgc": {
@@ -186,7 +186,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned ETC Addresses (1)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "9e504f4c-52ea-50bc-8369-32ad8086480a": {
     "Orgc": {
@@ -207,7 +207,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned ETH Addresses (123)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "07f69b7a-eb18-5335-af37-62d5d1266236": {
     "Orgc": {
@@ -228,7 +228,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned LTC Addresses (13)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "065e639c-3930-5dac-a710-e4153152a849": {
     "Orgc": {
@@ -249,7 +249,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned SOL Addresses (4)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "46da170b-14d9-566e-a758-97088c8ab885": {
     "Orgc": {
@@ -270,7 +270,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned TRX Addresses (273)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "4af2e654-d9fa-57fd-9ff6-a661c14bc5bf": {
     "Orgc": {
@@ -291,7 +291,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned USDC Addresses (2)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "4c5a064a-f576-5dc2-b4f8-9132516acefa": {
     "Orgc": {
@@ -312,7 +312,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned USDT Addresses (94)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "89dcbc93-31a0-5ea0-b67e-b8cf65fb8c23": {
     "Orgc": {
@@ -333,7 +333,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned XBT Addresses (532)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "14efb07f-0102-5ec7-a0a1-f27f646750ff": {
     "Orgc": {
@@ -354,7 +354,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned XMR Addresses (11)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "0b6617e4-24a0-59c1-b3cd-d6645d52efd8": {
     "Orgc": {
@@ -375,7 +375,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned XRP Addresses (1)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "098f9494-e4af-53cc-b40d-88f5c00c637a": {
     "Orgc": {
@@ -396,7 +396,7 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned XVG Addresses (1)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   },
   "f1b0df7f-ebcb-5534-9535-6f683aa1dd25": {
     "Orgc": {
@@ -417,6 +417,6 @@
     "date": "2026-12-02",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned ZEC Addresses (4)",
     "threat_level_id": "2",
-    "timestamp": "1796476570"
+    "timestamp": "1796563435"
   }
 }
