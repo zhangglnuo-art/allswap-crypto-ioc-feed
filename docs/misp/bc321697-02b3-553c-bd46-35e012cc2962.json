@@ -2,12 +2,12 @@
   "Event": {
     "uuid": "bc321697-02b3-553c-bd46-35e012cc2962",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned BCH Addresses (7)",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "analysis": "2",
     "threat_level_id": "2",
     "published": true,
     "distribution": "3",
-    "timestamp": "1796656215",
+    "timestamp": "1796743667",
     "Orgc": {
       "name": "AllSwap Security Labs",
       "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
@@ -30,7 +30,7 @@
         "value": "18M8bJWMzWHDBMxoLqjHHAffdRy4SrzkfB",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796656215",
+        "timestamp": "1796743667",
         "comment": "OFAC SDN Digital Currency Address - BCH | Entity: Secondeye Solution | SDN Ref: 30518 | Source: U.S. Treasury OFAC"
       },
       {
@@ -40,7 +40,7 @@
         "value": "qpf2cphc5dkuclkqur7lhj2yuqq9pk3hmukle77vhq",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796656215",
+        "timestamp": "1796743667",
         "comment": "OFAC SDN Digital Currency Address - BCH | Entity: SOUTHFRONT | SDN Ref: 31212 | Source: U.S. Treasury OFAC"
       },
       {
@@ -50,7 +50,7 @@
         "value": "qpusmp64rajses77x95g9ah825mtyyv74smwwkxhx3",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796656215",
+        "timestamp": "1796743667",
         "comment": "OFAC SDN Digital Currency Address - BCH | Entity: Peijnenburg Alex Adrianus Martinus | SDN Ref: 39585 | Source: U.S. Treasury OFAC"
       },
       {
@@ -60,7 +60,7 @@
         "value": "qq3vlashthktqpeppuv7trmw070e3mydgq63zq348v",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796656215",
+        "timestamp": "1796743667",
         "comment": "OFAC SDN Digital Currency Address - BCH | Entity: SOUTHFRONT | SDN Ref: 31212 | Source: U.S. Treasury OFAC"
       },
       {
@@ -70,7 +70,7 @@
         "value": "qqyuc9s700plhzr6awzru7g5z2d2p906uyrm6ht0r0",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796656215",
+        "timestamp": "1796743667",
         "comment": "OFAC SDN Digital Currency Address - BCH | Entity: Grimm Matthew Simon | SDN Ref: 39593 | Source: U.S. Treasury OFAC"
       },
       {
@@ -80,7 +80,7 @@
         "value": "qz9f2vz3033sg5vc5mf7m7xshmj0jugy4ummf05jk8",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796656215",
+        "timestamp": "1796743667",
         "comment": "OFAC SDN Digital Currency Address - BCH | Entity: Grimm Matthew Simon | SDN Ref: 39593 | Source: U.S. Treasury OFAC"
       },
       {
@@ -90,7 +90,7 @@
         "value": "qzjv8hrdvz6edu4gkzpnd4w6jc7zf296g5e9kkq4lx",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796656215",
+        "timestamp": "1796743667",
         "comment": "OFAC SDN Digital Currency Address - BCH | Entity: SOUTHFRONT | SDN Ref: 31212 | Source: U.S. Treasury OFAC"
       }
     ]
