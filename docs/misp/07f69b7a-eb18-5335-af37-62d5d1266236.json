@@ -2,12 +2,12 @@
   "Event": {
     "uuid": "07f69b7a-eb18-5335-af37-62d5d1266236",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned LTC Addresses (13)",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "analysis": "2",
     "threat_level_id": "2",
     "published": true,
     "distribution": "3",
-    "timestamp": "1796743667",
+    "timestamp": "1796838784",
     "Orgc": {
       "name": "AllSwap Security Labs",
       "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
@@ -30,7 +30,7 @@
         "value": "LNf2JDiuunBz7GMDKFYHN4rq5meXWxiwfb",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Wang Yunhe | SDN Ref: 43421 | Source: U.S. Treasury OFAC"
       },
       {
@@ -40,7 +40,7 @@
         "value": "LNwgtMxcKUQ51dw7bQL1yPQjBVZh6QEqsd",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: KARASAVIDI Dmitrii | SDN Ref: 29585 | Source: U.S. Treasury OFAC"
       },
       {
@@ -50,7 +50,7 @@
         "value": "LQAhYwwK5AR1JQiQPr7vu8Pu4b6qcxxvNB",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Secondeye Solution | SDN Ref: 30518 | Source: U.S. Treasury OFAC"
       },
       {
@@ -60,7 +60,7 @@
         "value": "LWnbjLYUfqeokfbWM4FcU7uk2FP2DSxuWS",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Andreyev Anton Nikolaeyvich | SDN Ref: 29703 | Source: U.S. Treasury OFAC"
       },
       {
@@ -70,7 +70,7 @@
         "value": "LaYUy1DGfVSuSF5KbPhbLrm8kRotqiwUJn",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Andreyev Anton Nikolaeyvich | SDN Ref: 29703 | Source: U.S. Treasury OFAC"
       },
       {
@@ -80,7 +80,7 @@
         "value": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Zheng Guanghua | SDN Ref: 26323 | Source: U.S. Treasury OFAC"
       },
       {
@@ -90,7 +90,7 @@
         "value": "LbPAqHvemZBv3pvAqiAtDnZ3U1t6EziaL1",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Rashevskyi Dmytro | SDN Ref: 57978 | Source: U.S. Treasury OFAC"
       },
       {
@@ -100,7 +100,7 @@
         "value": "LcP1DumXkNJbBtSYD3XxAfsJ2nZR5hLdpM",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Rashevskyi Dmytro | SDN Ref: 57978 | Source: U.S. Treasury OFAC"
       },
       {
@@ -110,7 +110,7 @@
         "value": "LeKvNdNEzgQkzVVnRdV3fAu2DSF1nLsNw6",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Secondeye Solution | SDN Ref: 30518 | Source: U.S. Treasury OFAC"
       },
       {
@@ -120,7 +120,7 @@
         "value": "Leo3j36nn1JcsUQruytQhFUdCdCH5YHMR3",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Lifshits Artem Mikhaylovich | SDN Ref: 29702 | Source: U.S. Treasury OFAC"
       },
       {
@@ -130,7 +130,7 @@
         "value": "LgwmgYnraU2uBWHVFUDgAmFCPYj5Yw8C9L",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Secondeye Solution | SDN Ref: 30518 | Source: U.S. Treasury OFAC"
       },
       {
@@ -140,7 +140,7 @@
         "value": "M8yFL6SFC6TreATegTyuSYkDfDRbisdpT3",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: Cryptex | SDN Ref: 50641 | Source: U.S. Treasury OFAC"
       },
       {
@@ -150,7 +150,7 @@
         "value": "ltc1qr8ntsedq8tv0svmxqhzvdcdl5k7kntdmnhwep7",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796743667",
+        "timestamp": "1796838784",
         "comment": "OFAC SDN Digital Currency Address - LTC | Entity: First VPN Service | SDN Ref: 57975 | Source: U.S. Treasury OFAC"
       }
     ]
