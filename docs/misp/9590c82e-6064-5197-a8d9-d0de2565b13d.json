@@ -2,12 +2,12 @@
   "Event": {
     "uuid": "9590c82e-6064-5197-a8d9-d0de2565b13d",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned BSC Addresses (1)",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "analysis": "2",
     "threat_level_id": "2",
     "published": true,
     "distribution": "3",
-    "timestamp": "1796838784",
+    "timestamp": "1796931426",
     "Orgc": {
       "name": "AllSwap Security Labs",
       "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
@@ -30,7 +30,7 @@
         "value": "0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796838784",
+        "timestamp": "1796931426",
         "comment": "OFAC SDN Digital Currency Address - BSC | Entity: Sim Hyon Sop | SDN Ref: 42498 | Source: U.S. Treasury OFAC"
       }
     ]

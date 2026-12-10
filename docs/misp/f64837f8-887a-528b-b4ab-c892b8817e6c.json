@@ -2,12 +2,12 @@
   "Event": {
     "uuid": "f64837f8-887a-528b-b4ab-c892b8817e6c",
     "info": "AllSwap OSINT Crypto IOCs - OFAC Sanctioned BTG Addresses (1)",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "analysis": "2",
     "threat_level_id": "2",
     "published": true,
     "distribution": "3",
-    "timestamp": "1796838784",
+    "timestamp": "1796931426",
     "Orgc": {
       "name": "AllSwap Security Labs",
       "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
@@ -30,7 +30,7 @@
         "value": "GPwg61XoHqQPNmAucFACuQ5H9sGCDv9TpS",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796838784",
+        "timestamp": "1796931426",
         "comment": "OFAC SDN Digital Currency Address - BTG | Entity: KARASAVIDI Dmitrii | SDN Ref: 29585 | Source: U.S. Treasury OFAC"
       }
     ]
