@@ -7,7 +7,7 @@
     "threat_level_id": "2",
     "published": true,
     "distribution": "3",
-    "timestamp": "1796931426",
+    "timestamp": "1797022050",
     "Orgc": {
       "name": "AllSwap Security Labs",
       "uuid": "99caaecd-2cd7-58c5-baf0-2ac6749313dc"
@@ -30,7 +30,7 @@
         "value": "bnb136ns6lfw4zs5hg4n85vdthaad7hq5m4gtkgf23",
         "to_ids": false,
         "distribution": "5",
-        "timestamp": "1796931426",
+        "timestamp": "1797022050",
         "comment": "OFAC SDN Digital Currency Address - BNB | Entity: CRYPTO HOME DMCC | SDN Ref: 58258 | Source: U.S. Treasury OFAC"
       }
     ]
